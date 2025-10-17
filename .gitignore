@@ -1,0 +1,8 @@
+# Environment
+.env
+.venv
+__pycache__
+
+
+# Keys
+cloud-sql-key.json
